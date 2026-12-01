@@ -138,92 +138,66 @@ const { Content } = await post.render();
 
         </div>
         
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {data.ourservices.map((service, index) => (
-            <div class="flex flex-col items-start justify-stretch py-6 px-6 min-h-72 bg-linear-to-bl hover:bg-linear-to-r from-green-200 to-blue-200 rounded-xl border shadow-[-3px_5px_8px_5px_rgba(0,0,0,0.35)] relative" data-aos-duration="900" data-aos="zoom-in" data-aos-delay={index * 100}>
-              <div class="bg-linear-to-r from-blue-400 to-green-400 w-28 h-28 rotate-45 m-auto my-6 p-4 rounded-lg transition-transform duration-300 ease-in-out hover:animate-bounce">
-                <div class="object-cover p-1 m-auto -rotate-45 place-content-center filter invert-26 sepia-82 saturate-7485 hue-rotate-186 brightness-106 contrast-103">
-                   <img src={service.icon} alt={service.alt} class="h-16 w-16" />
-                </div>
-              </div>
-              <div class="mt-4 text-center w-full">
-                <h3 class="font-semibold text-2xl pt-4 text-neutral-800 mb-3">{service.title}</h3>
-                <p class="text-gray-500 font-medium lg:text-lg sm:text-md">{service.description}</p>
-              </div>
+        <div class="service-slider" data-service-slider>
+          <div class="service-slider__tabs" role="tablist" aria-label="Our services">
+            {data.ourservices.map((service, index) => (
+              <button
+                type="button"
+                class="service-slider__tab"
+                role="tab"
+                id={`service-tab-${index}`}
+                aria-controls={`service-slide-${index}`}
+                aria-selected={index === 0 ? "true" : "false"}
+                tabindex={index === 0 ? 0 : -1}
+                data-service-tab={index}
+              >
+                <span class="service-slider__tab-number">{String(index + 1).padStart(2, "0")}</span>
+                <span>{service.title}</span>
+              </button>
+            ))}
+          </div>
+
+          <div class="service-slider__viewport" data-service-viewport>
+            <div class="service-slider__track" data-service-track>
+              {data.ourservices.map((service, index) => (
+                <article
+                  class="service-slider__slide"
+                  id={`service-slide-${index}`}
+                  role="tabpanel"
+                  aria-labelledby={`service-tab-${index}`}
+                  aria-hidden={index === 0 ? "false" : "true"}
+                  data-service-slide={index}
+                >
+                  <div class="service-slider__card">
+                    <div class="service-slider__icon-wrap">
+                      <img src={service.icon} alt={service.alt} loading="lazy" />
+                    </div>
+                    <div class="service-slider__card-content">
+                      <span class="service-slider__eyebrow">What we do</span>
+                      <h3>{service.title}</h3>
+                      <p>{service.description}</p>
+                    </div>
+                    <span class="service-slider__card-index">{String(index + 1).padStart(2, "0")}</span>
+                  </div>
+                </article>
+              ))}
             </div>
-          ))}
+          </div>
+
+          <div class="service-slider__controls">
+            <div class="service-slider__progress" aria-hidden="true">
+              <span data-service-progress></span>
+            </div>
+            <div class="service-slider__control-buttons">
+              <span class="service-slider__counter"><strong data-service-current>01</strong> / {String(data.ourservices.length).padStart(2, "0")}</span>
+              <button type="button" class="service-slider__arrow" data-service-prev aria-label="Previous service">←</button>
+              <button type="button" class="service-slider__arrow" data-service-next aria-label="Next service">→</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
     
-<script is:inline>
-  document.addEventListener("DOMContentLoaded", () => {
-    const grid = document.querySelector(".grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-4");
-
-    if (!grid) return;
-
-    const cards = Array.from(grid.children);
-
-    if (cards.length <= 1) return;
-
-    let currentIndex = 0;
-    let interval;
-
-    function slideNext() {
-      currentIndex++;
-
-      if (currentIndex >= cards.length) {
-        currentIndex = 0;
-      }
-
-      cards[currentIndex].scrollIntoView({
-        behavior: "smooth",
-        block: "nearest",
-        inline: "center"
-      });
-    }
-
-    function startSlider() {
-      interval = setInterval(slideNext, 3000);
-    }
-
-    function stopSlider() {
-      clearInterval(interval);
-    }
-
-    grid.style.display = "flex";
-    grid.style.overflowX = "auto";
-    grid.style.scrollBehavior = "smooth";
-    grid.style.scrollSnapType = "x mandatory";
-    grid.style.gap = "24px";
-
-    cards.forEach((card) => {
-      card.style.flex = "0 0 100%";
-      card.style.scrollSnapAlign = "center";
-    });
-
-    const mediaQuery = window.matchMedia("(min-width: 768px)");
-
-    function updateCardWidth() {
-      cards.forEach((card) => {
-        card.style.flex = mediaQuery.matches
-          ? "0 0 calc(50% - 12px)"
-          : "0 0 100%";
-      });
-    }
-
-    updateCardWidth();
-    mediaQuery.addEventListener("change", updateCardWidth);
-
-    startSlider();
-
-    grid.addEventListener("mouseenter", stopSlider);
-    grid.addEventListener("mouseleave", startSlider);
-
-    grid.addEventListener("touchstart", stopSlider);
-    grid.addEventListener("touchend", startSlider);
-  });
-</script>
 
     <!-- Why Choose Us Section -->
     <section class="py-20">
