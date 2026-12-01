@@ -1,201 +1,216 @@
 ---
-title: "Social Media Marketing Agency India"
-description: "Tired of agencies chasing likes instead of leads? We're Devikxa - a different kind of social media marketing agency in India. We build revenue-driving social media strategies that convert followers into customers, not just fans."
-heroTitle: "You're Getting Likes. But Are You Getting Sales?"
-heroDescription: "The right social media marketing agency in India for 2026. We focus on revenue, not just engagement and followers."
-heroParagraph: "I've spent 10+ years building social media strategies for Indian businesses that need actual ROI. From Delhi's fashion boutiques to Mumbai's restaurants and Bangalore's tech startups. Your current social media might show 'great engagement' but if it's not driving sales and leads, it's just digital entertainment. Let's fix that."
+title: "Social Media Marketing Agency in India"
+description: "Turn followers into revenue with our social media marketing agency in India. Instagram Reels, LinkedIn B2B, WhatsApp commerce & vernacular SMM. Free audit."
+heroTitle: "Revenue-Focused Social Media Marketing Agency in India"
+heroDescription: "You're getting likes and views—but are you getting sales? We turn Instagram, LinkedIn, YouTube, and WhatsApp into predictable customer acquisition channels."
+heroParagraph: "At DevikXa, our social media strategists, short-form video editors, and conversion specialists build full-funnel social growth systems for Indian D2C brands, B2B companies, and local businesses. Posting generic festival templates just to stay active burns budget. We align every Reel, carousel, LinkedIn post, and WhatsApp flow directly with qualified leads and store revenue."
 
 features:
-  - title: "Revenue-First Social Strategy, Not Vanity Metrics"
-    description: "We optimize for leads generated and sales closed, not just likes and shares. Your 10,000 followers mean nothing if they don't buy. We fix that."
-  - title: "Platform-Specific Strategy for Indian Audiences"
-    description: "Instagram for D2C, LinkedIn for B2B, WhatsApp for conversions. We don't post the same content everywhere - we build platform-specific strategies."
-  - title: "Vernacular Content That Actually Connects"
-    description: "Hindi, Tamil, Telugu, Punjabi content that resonates. We speak your audience's language - both culturally and literally."
-  - title: "Commerce-First Social Selling"
-    description: "We don't just build communities - we build sales channels. Instagram Shopping, WhatsApp catalogs, Facebook storefronts that actually sell."
-  - title: "Influencer Marketing That Drives ROI"
-    description: "We partner with nano and micro-influencers who actually influence buying decisions, not just post sponsored content."
-  - title: "Built for India's Mobile-First Social Users"
-    description: "Content optimized for small screens, slow networks, and mobile shopping habits. Because that's where India scrolls and shops."
+  - title: "Pipeline & Revenue First, Not Vanity Likes"
+    description: "Followers do not pay salaries. We track UTM-tagged website sales, Instagram DM inquiries, WhatsApp catalog orders, and qualified B2B leads from every campaign."
+  - title: "Short-Form Video & Reels Production Engine"
+    description: "High-retention Instagram Reels and YouTube Shorts scripted around buyer objections, product demos, and founder storytelling—built for 2026 mobile discovery."
+  - title: "Instagram DM & WhatsApp Sales Funnels"
+    description: "We pair viral hooks with automated comment-to-DM workflows and WhatsApp Business catalogs so interested viewers convert immediately without friction."
+  - title: "Vernacular Social Storytelling Across India"
+    description: "Culturally fluent content in Hindi, Hinglish, Tamil, Telugu, Gujarati, and Punjabi that earns trust across metro and high-growth Tier-2/3 Indian markets."
+  - title: "Founder-Led B2B Authority on LinkedIn"
+    description: "Executive positioning, carousels, and inbound outreach frameworks that put your B2B leadership in front of Indian and global decision-makers."
+  - title: "Organic Content Built to Scale Paid Social"
+    description: "We test hooks organically first, identify winning creatives by watch-time and clicks, and hand proven winners directly into Meta and LinkedIn ad campaigns."
 
-sertvicetitle: "Complete Social Media Marketing Services in India"
-sertvicedisc: "Forget 'monthly posting packages'. We offer strategic social media management built for Indian audiences and focused on actual business results."
+sertvicetitle: "Complete Social Media Marketing Services in India Built for Conversions"
+sertvicedisc: "Skip cookie-cutter '15 posts a month' packages. Every platform we manage is engineered around Indian consumer psychology, commerce integration, and measurable ROI."
 
 ourservices:
-  - title: "Instagram Marketing & Management"
-    description: "Complete Instagram strategy - from Reels that trend to DMs that convert. We build your brand and drive sales on India's favorite visual platform."
+  - title: "Instagram Growth, Reels & DM Funnels"
+    description: "End-to-end Instagram strategy covering scriptwriting, high-retention Reels, save-worthy carousels, and automated comment-to-DM lead capture."
     icon: "/images/icons/instagram-marketing.png"
-    alt: "Instagram Marketing Services India"
+    alt: "Instagram Reels and social growth icon"
 
-  - title: "LinkedIn B2B Lead Generation"
-    description: "Thought leadership, lead generation, and corporate branding on LinkedIn. We connect you with decision-makers, not just connections."
+  - title: "LinkedIn B2B Authority & Lead Generation"
+    description: "Founder branding, industry carousels, and inbound pipeline systems designed to attract B2B buyers, SaaS demos, and enterprise partnerships."
     icon: "/images/icons/linkedin-b2b.png"
-    alt: "LinkedIn Marketing Services India"
+    alt: "LinkedIn B2B executive branding and lead generation icon"
 
-  - title: "Facebook Community Building"
-    description: "Building engaged communities that become loyal customer bases. Groups, pages, and conversations that drive business growth."
+  - title: "Facebook Page & Local Community Growth"
+    description: "Active community management, regional video distribution, and local group engagement that drive store walk-ins and repeat neighborhood referrals."
     icon: "/images/icons/facebook-community.png"
-    alt: "Facebook Marketing Agency India"
+    alt: "Facebook community and local engagement icon"
 
-  - title: "YouTube Channel Management"
-    description: "Content strategy, video production, and channel growth for India's fastest-growing social platform. Build authority and drive conversions."
+  - title: "YouTube Shorts & Channel Management"
+    description: "Search-optimized YouTube titles, thumbnails, Shorts repurposing, and long-form content systems that build lasting brand authority and buyer trust."
     icon: "/images/icons/youtube-ads.png"
-    alt: "YouTube Channel Management Services India"
+    alt: "YouTube Shorts and channel growth management icon"
 
-  - title: "WhatsApp Business Automation"
-    description: "Complete WhatsApp Business solutions - from automated catalogs to sales funnels. Convert India's favorite messaging app into a revenue channel."
+  - title: "WhatsApp Business Automation & Catalogs"
+    description: "Automated inquiry routing, broadcast campaigns, order notifications, and interactive product catalogs that turn WhatsApp into a 24/7 sales desk."
     icon: "/images/icons/whatsapp.png"
-    alt: "WhatsApp Business Marketing India"
+    alt: "WhatsApp Business sales automation and catalog icon"
 
-  - title: "Social Commerce Setup & Management"
-    description: "Instagram Shopping, Facebook Shops, and social storefronts. Turn your social media into a 24/7 sales channel."
+  - title: "Social Commerce & Storefront Integration"
+    description: "Seamless Meta Commerce catalogs, Shopify/WooCommerce feed sync, and frictionless mobile checkout flows so shoppers buy in two taps."
     icon: "/images/icons/social-media.png"
-    alt: "Social Commerce Services India"
+    alt: "Social commerce storefront integration icon"
 
-  - title: "Content Creation for Indian Audiences"
-    description: "Platform-specific content in multiple Indian languages. Videos, carousels, stories, and posts that resonate with your target audience."
+  - title: "UGC, Creator & Vernacular Content Studio"
+    description: "Vetted nano and micro-influencer collaborations plus multilingual video scripts tailored for authentic regional trust across Indian audiences."
     icon: "/images/icons/content-write.png"
-    alt: "Social Media Content Creation India"
+    alt: "Creator UGC and multilingual content production icon"
 
-  - title: "Social Media Advertising"
-    description: "Paid social campaigns on Meta, LinkedIn, and YouTube. We don't just boost posts - we run conversion-focused ad campaigns."
+  - title: "Paid Social & Creative Whitelisting"
+    description: "Conversion-focused Meta, LinkedIn, and YouTube ad amplification backed by real creative testing—never wasteful 'Boost Post' clicks."
     icon: "/images/icons/social-media.png"
-    alt: "Social Media Advertising Services India"
+    alt: "Paid social advertising and creative amplification icon"
 
-whychoosetitle: "Why We're Not Just Another Social Media Agency in India"
-whychoosedisc: "We're revenue consultants who specialize in social media. We care about your sales pipeline, not just your engagement rate."
+whychoosetitle: "Why Indian Brands Partner With DevikXa for Social Media"
+whychoosedisc: "We operate as a commercial growth team, not a graphic design factory. Every content calendar is tied to audience research, conversion mechanics, and clear reporting."
 
 whyChooseUs:
   - number: 1
-    title: "We Measure Sales, Not Just Engagement"
-    description: "Most agencies show you likes and shares. We show you leads generated and revenue tracked directly to social media efforts."
+    title: "Revenue & Lead Attribution Over Applause"
+    description: "We report on DM conversations started, WhatsApp leads, UTM-tracked checkouts, and pipeline assisted—never hiding behind empty reach screenshots."
   - number: 2
-    title: "Platform Specialists, Not Generalists"
-    description: "We have dedicated experts for Instagram, LinkedIn, YouTube, and WhatsApp. Platform mastery matters for results."
+    title: "Platform-Native Content, Never Copy-Paste"
+    description: "What works on Instagram Reels flops on LinkedIn. We tailor aspect ratios, hooks, captions, and calls-to-action natively for each platform's algorithm."
   - number: 3
-    title: "Vernacular Content Expertise"
-    description: "We create content in 6+ Indian languages. Your next customer might engage in Hindi but buy in English - we optimize for that journey."
+    title: "Hook-First Short-Form Video Expertise"
+    description: "Our team scripts the first 3 seconds for thumb-stop retention, adds mobile-friendly captions for muted viewing, and ends with clear conversion prompts."
   - number: 4
-    title: "Commerce-First Approach"
-    description: "Every piece of content has a commercial purpose - to educate, nurture, or sell. No random posting just to 'stay active'."
+    title: "Built-In Social Search (Social SEO)"
+    description: "Young Indian buyers search directly inside Instagram and YouTube. We optimize bios, spoken keywords, captions, and alt text so your brand ranks in social search."
   - number: 5
-    title: "Direct Access to Strategy Leads"
-    description: "You work with our senior strategists who've built brands from scratch, not junior executives posting from templates."
+    title: "Direct Collaboration With Senior Strategists"
+    description: "You review monthly content roadmaps and creative angles directly with senior strategists—not junior interns recycling Canva templates."
   - number: 6
-    title: "Transparent ROI Reporting"
-    description: "We show you exactly which platforms, content types, and campaigns generated revenue. No vanity metrics, just business impact."
+    title: "Full Brand Ownership & Approval Workflow"
+    description: "You retain 100% admin ownership of every page, ad account, and raw creative file, with structured pre-publishing approval calendars every month."
   - number: 7
-    title: "We Understand India's Social Behavior"
-    description: "Festival seasons, regional trends, cultural nuances - we create content that fits India's social calendar and mindset."
+    title: "Aligned With India's Cultural & Festival Calendar"
+    description: "From Diwali, Raksha Bandhan, and wedding seasons to regional festivals and IPL moments, we plan high-converting campaigns weeks ahead of demand spikes."
   - number: 8
-    title: "Integrated with Overall Marketing"
-    description: "Your social media doesn't live in isolation. We integrate it with your website, email, and other channels for maximum impact."
+    title: "Connected to Your Website, SEO & Paid Ads"
+    description: "Because DevikXa also handles web development, SEO, and PPC in-house, your social traffic lands on fast, high-converting pages instead of leaky funnels."
 
-resultdriventitle: "Social Media That Drives Business Growth, Not Just Engagement"
+resultdriventitle: "Social Media That Builds Trust and Closes Sales"
 resultdrivenimg: "/images/social-results-dashboard.png"
 
-resultdrivenparap1: "Let me be real: High engagement with zero sales is just digital applause. We've seen businesses with 50K followers generating 5 sales/month. That's broken social media."
-resultdrivenparap2: "Our approach starts with your business goals. Who are your ideal customers? Where do they spend time online? What content makes them trust and buy? Then we build a social media ecosystem that attracts and converts."
-resultdrivenparap3: "We work with Indian business owners who are tired of agencies posting content just to 'be active'. If you want social media that actually contributes to revenue, you're in the right place."
+resultdrivenparap1: "High engagement with zero revenue is just digital entertainment. Too many Indian brands spend months chasing viral trends or buying generic static posts, only to end up with an audience that likes memes but never clicks 'Buy Now' or books a call."
+resultdrivenparap2: "Our system reverses that mistake. We start by auditing your buyer journey: what doubts stop your customers from purchasing, which platforms they actually use to research brands, and how we can capture leads directly inside DMs, WhatsApp, or your store checkout."
+resultdrivenparap3: "Whether you are a D2C brand scaling Instagram Reels and Meta catalogs, a B2B founder building authority on LinkedIn, or a local business capturing neighborhood bookings, DevikXa turns social attention into measurable revenue."
 
-faqmaintitle: "Real Questions About Social Media Marketing in India"
+faqmaintitle: "Frequently Asked Questions About Social Media Marketing in India"
 faqs:
-  - question: "How much does social media marketing cost in India?"
-    answer: "It varies by platform and scope. Basic posting packages start around ₹15,000/month, but strategic social media management that drives revenue starts at ₹40,000/month. Remember - cheap social media management often means irrelevant content that doesn't convert."
-  - question: "How long does it take to see results from social media?"
-    answer: "Immediate results in engagement (1-4 weeks), but revenue results take 3-6 months of consistent, strategic posting. Building trust and authority takes time - anyone promising instant sales is overselling."
-  - question: "Which platform is best for my business?"
-    answer: "Depends entirely on your audience. B2B? LinkedIn. Fashion/beauty? Instagram. Local services? Facebook. Education? YouTube. We analyze your audience and recommend the right mix - not every business needs every platform."
-  - question: "Can social media actually generate sales for B2B businesses?"
-    answer: "Absolutely. LinkedIn is a goldmine for B2B lead generation. We've helped Pune software companies and Delhi consulting firms generate crores in revenue through strategic LinkedIn marketing. The key is thought leadership, not promotional content."
+  - question: "How much does social media marketing cost in India in 2026?"
+    answer: "Monthly retainers depend on platform count and video production depth. Starter social management for local businesses typically ranges from ₹15,000 to ₹25,000/month. Full-funnel strategic management—including Reels scripting/editing, DM automation, community management, and ROI tracking—typically starts at ₹35,000 to ₹75,000+/month, excluding optional ad spend or influencer fees."
+  - question: "How long does it take to generate leads and sales from social media?"
+    answer: "Profile optimization, DM funnels, and short-form video hooks usually lift reach and inquiries within the first 2 to 4 weeks. Building compounding organic trust and consistent monthly revenue typically takes 3 to 6 months—though pairing organic content with targeted paid social accelerates sales from month one."
+  - question: "Which social media platforms should my business focus on?"
+    answer: "Do not spread your budget thin across five channels. D2C fashion, beauty, food, and lifestyle brands see the highest ROI on Instagram + WhatsApp. B2B, SaaS, and consulting firms win on LinkedIn + YouTube. Local clinics, restaurants, and retail businesses perform best on Instagram Reels, Facebook local reach, and WhatsApp booking flows."
+  - question: "Can social media genuinely generate leads for B2B companies in India?"
+    answer: "Yes—when executed through founder-led authority rather than boring corporate flyers. On LinkedIn and YouTube, publishing practical case breakdowns, technical carousels, and buyer guides attracts inbound inquiries from founders, procurement heads, and CXOs who are actively evaluating vendors."
+  - question: "Do we approve every post and Reel before it goes live?"
+    answer: "Yes, 100%. Every month we share a structured content calendar containing Reel scripts, creative drafts, captions, and publishing dates for your sign-off. Nothing is ever published on your brand channels without your explicit approval."
+  - question: "Do you handle Instagram DM automation, WhatsApp catalogs, and paid social ads?"
+    answer: "Yes. We set up Meta-compliant comment-to-DM triggers (such as ManyChat flows), WhatsApp Business product catalogs and quick-reply funnels, and performance-driven Meta or LinkedIn ad campaigns so organic attention converts seamlessly into revenue."
 
-industrytitle: "Social Media That Understands India's Diverse Markets"
-industrydisc: "Every industry uses social media differently. We don't use generic strategies - we build custom plans for how your specific customers use social platforms."
+industrytitle: "Tailored Social Playbooks for India's Diverse Markets"
+industrydisc: "A D2C skincare brand, a B2B machinery exporter, and a neighborhood dental clinic need completely different content engines. We customize formats, languages, and conversion funnels for your vertical."
 
 industries:
-  - title: "E-commerce & D2C Brands"
-    img: "/images/b2b.png"
+  - title: "E-Commerce & D2C Brands"
+    img: "/images/b2c.png"
     categories:
       - "Fashion & Apparel Brands"
       - "Beauty & Personal Care"
       - "Home & Kitchen Products"
       - "Electronics & Gadgets"
-      - "Food & Beverage Brands"
+      - "Organic Food & Beverage Brands"
   - title: "B2B & Professional Services"
-    img: "/images/b2c.png"
+    img: "/images/b2b.png"
     categories:
-      - "Software & Technology"
-      - "Consulting & Advisory"
-      - "Manufacturing & Industrial"
-      - "Financial Services"
-      - "Legal & Professional"
+      - "Software, SaaS & IT Services"
+      - "Consulting & Financial Advisory"
+      - "Manufacturing & B2B Exports"
+      - "Real Estate Developers"
+      - "Legal & Corporate Firms"
   - title: "Local & Retail Businesses"
     img: "/images/services.png"
     categories:
-      - "Restaurants & Cafes"
-      - "Retail Stores"
-      - "Healthcare & Wellness"
-      - "Education & Coaching"
-      - "Real Estate & Property"
+      - "Restaurants, Cafes & Cloud Kitchens"
+      - "Jewellery & Retail Showrooms"
+      - "Healthcare, Clinics & Wellness"
+      - "Education & Coaching Institutes"
+      - "Hospitality & Travel Brands"
 
 callToAction:
-  title: "Ready for Social Media That Actually Drives Revenue?"
-  description: "Book your Free Social Media Audit. I'll personally review your current social presence and show you exactly what's working (and what's wasting time) - plus the 3-step plan to fix it."
+  title: "Ready for Social Media That Actually Grows Your Sales?"
+  description: "Book your free Social Media Audit. Our strategy team will review your profiles, content hooks, and conversion leaks—and send you a practical 3-step growth plan."
 
 seo:
-  metaTitle: "Social Media Marketing Agency India | SMMA Services | Revenue-Focused Social Media | Devikxa"
-  metaDescription: "Tired of social media that doesn't convert? Devikxa is a social media marketing agency in India offering revenue-focused Instagram, LinkedIn, Facebook, and YouTube marketing. Vernacular content, social commerce, and lead generation."
+  metaTitle: "Social Media Marketing Agency India | ROI SMM – DevikXa"
+  metaDescription: "Turn followers into revenue with our social media marketing agency in India. Instagram Reels, LinkedIn B2B, WhatsApp commerce & vernacular SMM. Free audit."
   keywords:
     - "social media marketing agency India"
-    - "social media agency India"
-    - "SMMA services India"
+    - "social media marketing agency in India"
+    - "SMM services India"
     - "Instagram marketing agency India"
-    - "LinkedIn marketing India"
-    - "social media management services"
-    - "Facebook marketing agency India"
+    - "LinkedIn B2B marketing India"
+    - "social media management services India"
+    - "WhatsApp marketing agency India"
     - "YouTube marketing services India"
-    - "social media marketing company"
+    - "social commerce agency India"
 ---
 
-## About Our Social Media Approach: It's About Business Results, Not Just Engagement
+## Why Generic "30 Posts a Month" Packages Fail in 2026
 
-I've been managing social media for Indian businesses since 2012. Back then, having any social presence was enough. Today? If your social media isn't driving qualified leads and sales, you're wasting resources.
+A few years ago, posting a branded graphic every Monday and a festival greeting every Friday was enough to look active online. In 2026, social algorithms ignore passive templates—and Indian consumers scroll straight past obvious stock graphics.
 
-That's where most social media agencies in India fail. They're focused on engagement and followers. We're focused on pipeline generation and revenue attribution.
+Today's winning brands treat social media as a **discovery-to-commerce funnel**:
+- **Short-form video** (Instagram Reels & YouTube Shorts) drives cold organic reach.
+- **Social SEO** (keyword-optimized bios, spoken hooks, and captions) captures active in-app searchers.
+- **Conversational commerce** (Instagram DM automation & WhatsApp Business flows) converts high-intent viewers before they get distracted and leave the app.
 
-### The Problem We Fix Every Day:
-Businesses posting daily with zero ROI. Beautiful feeds with terrible conversion rates. Agencies celebrating viral posts while clients wonder where the sales are. It's frustrating to watch businesses invest time and money in social media that doesn't contribute to their bottom line.
+At **DevikXa**, our Jaipur-based creative, strategy, and performance team builds social engines designed for revenue—not vanity applause.
 
-### Our Three-Phase Process That Actually Works:
+## Platform Playbook: Which Social Channel Fits Your Business Model?
 
-**Phase 1: Revenue-Aligned Social Audit**
-We don't start with content calendars. We start with your business objectives. What's your customer acquisition cost target? What's your ideal customer profile? What social proof matters to your buyers? We audit your current social media against revenue metrics, not just engagement metrics. This phase alone has helped Surat jewelry brands identify ₹25 lakh/year in missed social commerce opportunities.
+Instead of pushing every client onto every platform, we concentrate your budget where your buyers actually discover and purchase:
 
-**Phase 2: Platform-Specific Strategy Build**
-Now we build strategies. But not one-size-fits-all. Instagram for visual storytelling and direct sales. LinkedIn for authority building and B2B leads. YouTube for educational content and brand authority. WhatsApp for customer service and conversions. We've helped Bangalore SaaS companies generate 200+ qualified leads/month from LinkedIn and Delhi fashion brands achieve 20% of revenue from Instagram Shopping.
+| Platform | Best Suited For | Core Content Engine | Primary Conversion Path |
+| :--- | :--- | :--- | :--- |
+| **Instagram** | D2C brands, fashion, food, clinics, local retail | High-retention Reels, founder POVs, saveable carousels, creator UGC | Comment-to-DM automation, Shopify/Meta Shop, bio links |
+| **LinkedIn** | B2B services, SaaS, IT firms, exporters, consultants | Founder thought leadership, breakdown carousels, mini case studies | Inbound DMs, lead-gen forms, consultation booking links |
+| **YouTube & Shorts** | EdTech, high-ticket B2C, SaaS, healthcare, D2C demos | Search-intent tutorials, product comparisons, repurposed Shorts | Pinned comment links, description CTAs, retargeting pools |
+| **WhatsApp Business** | D2C repeat buyers, clinics, dealerships, local services | Interactive catalogs, broadcast offers, automated inquiry replies | Direct chat closing, UPI payment links, appointment booking |
+| **Facebook** | Tier-2/3 regional audiences, local retail, community niches | Vernacular videos, local event promos, niche community groups | Messenger/WhatsApp click-to-chat, local store visits |
 
-**Phase 3: Continuous Revenue Optimization**
-Social media isn't set-and-forget. We analyze performance data weekly. We test new content formats monthly. We optimize posting times based on audience behavior. We make data-driven decisions that increase your social media ROI quarter after quarter.
+## 2026 Social Media Marketing Pricing in India
 
-## Why Indian Businesses Choose Us for Social Media Marketing
+Transparent pricing helps you match scope to business stage without hidden surprises:
 
-### We Understand India's Unique Social Landscape
-India socializes differently online. We optimize for:
-- **Multiple platform usage** (Indians use 4+ platforms regularly)
-- **Vernacular content consumption** across languages and dialects
-- **Mobile-first engagement** on budget smartphones
-- **Festival and seasonal trends** that drive social conversations
-- **Trust-building patterns** unique to Indian consumers
+| Package Tier | Typical Monthly Retainer | Ideal Business Stage | Core Monthly Scope |
+| :--- | :--- | :--- | :--- |
+| **Starter Presence & Local** | ₹15,000 – ₹25,000 / mo | Local clinics, cafes, showrooms, early startups | 1–2 platforms, 8–12 tailored posts/Reels, bio & Social SEO optimization, monthly reporting |
+| **Growth & Revenue Retainer** | ₹35,000 – ₹60,000 / mo | Growing D2C brands, B2B firms, multi-city services | 2–3 platforms, 12–16 Reels & carousels, scriptwriting, DM/WhatsApp funnel setup, UTM ROI tracking |
+| **Full-Funnel Scale + Paid Social** | ₹65,000 – ₹1,20,000+ / mo | Scaling e-commerce & high-growth national brands | Omnichannel content studio, creator/UGC coordination, Meta/LinkedIn ad creative testing, weekly CRO syncs |
 
-### We've Driven Results Across India's Business Spectrum
-From Chennai's automobile dealers using WhatsApp for service bookings to Mumbai's restaurants growing through Instagram Reels, from Pune's IT companies generating leads on LinkedIn to Jaipur's handicraft brands selling through Facebook Shops - we understand that different industries need different social media approaches. We don't use templates - we build custom solutions.
+*Note: Paid ad media budgets and third-party creator/influencer fees are billed transparently and separately so you always control spend.*
 
-### We're Revenue Partners, Not Just Content Creators
-Most social media agencies disappear after posting content. We stick around. We're invested in your social media ROI because when your social channels drive revenue, we build lasting partnerships. We offer weekly performance reviews, transparent attribution reporting, and strategic content planning. Your social media isn't a cost center - it's a revenue channel that needs strategic management.
+## Our 4-Stage Social Revenue Engine
 
-## Ready for Social Media That Actually Contributes to Your Business?
+### 1. Funnel Audit & Buyer Positioning
+Before designing a single creative, we audit your existing profiles, competitors, comment sections, and customer FAQs. We define clear content pillars: **Discovery** (cold reach), **Trust** (proof, demos, behind-the-scenes), and **Conversion** (offers, objection-handling, and direct CTAs).
 
-If you're tired of agencies that treat social media like a content broadcasting exercise instead of a revenue generation tool, let's talk. We build social strategies that attract qualified prospects, build authentic relationships, and convert followers into loyal customers.
+### 2. Short-Form Video & Vernacular Production
+We script mobile-first Reels, Shorts, and carousels using thumb-stop visual hooks, clean typography for sound-off scrollers, and natural Hinglish or regional language delivery where it boosts relatability. You review and approve every batch on a clear monthly calendar.
 
-Your social media should be your most engaging customer acquisition channel. Let's build it that way.
+### 3. DM Automation, WhatsApp & Social Commerce
+Traffic dies when users have to hunt through a slow website to find a price or product link. We implement automated Instagram comment triggers (*"Comment 'PRICE' to get the link"*), WhatsApp Business catalogs, and clean mobile product pages. *(If your online store needs a faster conversion foundation before scaling social commerce, explore our [Shopify website development cost guide in India](/blog/shopify-website-development-cost-in-india/).)*
+
+### 4. Attribution, Creator Whitelisting & Paid Scaling
+Every month, we measure what actually moved pipeline—not just likes. Your highest-performing organic Reels and UGC videos become the exact creative fuel for paid campaigns through our [ROI-focused PPC and Meta Ads management services](/services/ppc-management-services-india/), while our [SEO services in India](/services/seo-service-india/) capture the branded search demand your social presence generates.
+
+## Request Your Free Social Media Audit
+
+Stop paying for calendars that keep your feed busy while leaving your sales team idle. **[Book a free Social Media Audit with DevikXa](/contact-us/)**—we will review your live channels, pinpoint why engagement is not converting into leads, and share a practical 3-step roadmap to turn your audience into customers.
