@@ -156,6 +156,75 @@ const { Content } = await post.render();
       </div>
     </section>
     
+<script is:inline>
+  document.addEventListener("DOMContentLoaded", () => {
+    const grid = document.querySelector(".grid.grid-cols-1.md\\:grid-cols-2.lg\\:grid-cols-4");
+
+    if (!grid) return;
+
+    const cards = Array.from(grid.children);
+
+    if (cards.length <= 1) return;
+
+    let currentIndex = 0;
+    let interval;
+
+    function slideNext() {
+      currentIndex++;
+
+      if (currentIndex >= cards.length) {
+        currentIndex = 0;
+      }
+
+      cards[currentIndex].scrollIntoView({
+        behavior: "smooth",
+        block: "nearest",
+        inline: "center"
+      });
+    }
+
+    function startSlider() {
+      interval = setInterval(slideNext, 3000);
+    }
+
+    function stopSlider() {
+      clearInterval(interval);
+    }
+
+    grid.style.display = "flex";
+    grid.style.overflowX = "auto";
+    grid.style.scrollBehavior = "smooth";
+    grid.style.scrollSnapType = "x mandatory";
+    grid.style.gap = "24px";
+
+    cards.forEach((card) => {
+      card.style.flex = "0 0 100%";
+      card.style.scrollSnapAlign = "center";
+    });
+
+    const mediaQuery = window.matchMedia("(min-width: 768px)");
+
+    function updateCardWidth() {
+      cards.forEach((card) => {
+        card.style.flex = mediaQuery.matches
+          ? "0 0 calc(50% - 12px)"
+          : "0 0 100%";
+      });
+    }
+
+    updateCardWidth();
+    mediaQuery.addEventListener("change", updateCardWidth);
+
+    startSlider();
+
+    grid.addEventListener("mouseenter", stopSlider);
+    grid.addEventListener("mouseleave", startSlider);
+
+    grid.addEventListener("touchstart", stopSlider);
+    grid.addEventListener("touchend", startSlider);
+  });
+</script>
+
     <!-- Why Choose Us Section -->
     <section class="py-20">
       <div class="container mx-auto px-12 py-12 bg-linear-to-r from-green-400 to-blue-400 rounded-2xl">
