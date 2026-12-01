@@ -2488,7 +2488,97 @@ color: #2f2164;
             .toc-container { position: relative; }
             .sidebar { position: relative; margin-top: 2rem; }
         }
-		
+	
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    font-family: inherit;
+    font-size: 15px;
+    line-height: 1.6;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+thead {
+    background: #f3f4f6;
+}
+
+th,
+td {
+    padding: 16px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: top;
+}
+
+th {
+    font-weight: 700;
+    color: #111827;
+    white-space: nowrap;
+}
+
+td {
+    color: #4b5563;
+}
+
+td strong {
+    color: #111827;
+    font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+tbody tr:hover {
+    background: #f1f5f9;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Tablet */
+@media screen and (max-width: 992px) {
+    table {
+        font-size: 14px;
+    }
+
+    th,
+    td {
+        padding: 12px 14px;
+    }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: normal;
+    }
+
+    thead,
+    tbody,
+    tr {
+        width: 100%;
+    }
+
+    th,
+    td {
+        min-width: 160px;
+        padding: 12px;
+    }
+
+    th {
+        white-space: normal;
+    }
+}
 		
 		
 		
