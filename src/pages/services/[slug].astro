@@ -156,31 +156,258 @@ const { Content } = await post.render();
     </section>
     
 
-    <!-- Why Choose Us Section -->
-    <section class="py-20">
-      <div class="container mx-auto px-12 py-12 bg-linear-to-r from-green-400 to-blue-400 rounded-2xl">
-        <div class="text-center mb-16">
-          <h2 class="hero-title text-4xl md:text-5xl font-black text-gray-900 mb-6" data-aos="fade-up" data-aos-duration="900">
-            {data.whychoosetitle}
-          </h2>
-          <p class="text-gray-800 text-xl mx-auto" data-aos="fade-up" data-aos-duration="900">
-            {data.whychoosedisc}
-          </p>
-        </div>
-        
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {data.whyChooseUs.map((item, index) => (
-            <div class="bg-linear-to-bl hover:bg-linear-to-r from-green-200 to-blue-200 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-duration="900" data-aos-delay={100 + (index * 100)}>
-              <div class="w-8 h-8 text-2xl font-bold bg-linear-to-r from-blue-400 to-green-400 rounded-full flex items-center justify-center mb-6">
-                {item.number}
-              </div>
-              <h3 class="text-2xl font-bold text-gray-900 mb-4">{item.title}</h3>
-              <p class="text-gray-800">{item.description}</p>
+   
+<!-- Why Choose Us Section -->
+<section class="py-20">
+  <div class="container mx-auto px-12 py-12 bg-linear-to-r from-green-400 to-blue-400 rounded-2xl">
+    <div class="text-center mb-16">
+      <h2 class="hero-title text-4xl md:text-5xl font-black text-gray-900 mb-6" data-aos="fade-up" data-aos-duration="900">
+        {data.whychoosetitle}
+      </h2>
+      <p class="text-gray-800 text-xl mx-auto" data-aos="fade-up" data-aos-duration="900">
+        {data.whychoosedisc}
+      </p>
+    </div>
+
+    <div class="why-slider-wrapper">
+      <div class="why-slider">
+        {data.whyChooseUs.map((item, index) => (
+          <div class="why-slider-card bg-linear-to-bl hover:bg-linear-to-r from-green-200 to-blue-200 p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300" data-aos="fade-up" data-aos-duration="900" data-aos-delay={100 + (index * 100)}>
+            <div class="w-8 h-8 text-2xl font-bold bg-linear-to-r from-blue-400 to-green-400 rounded-full flex items-center justify-center mb-6">
+              {item.number}
             </div>
-          ))}
-        </div>
+            <h3 class="text-2xl font-bold text-gray-900 mb-4">{item.title}</h3>
+            <p class="text-gray-800">{item.description}</p>
+          </div>
+        ))}
       </div>
-    </section>
+    </div>
+
+    <div class="why-slider-controls">
+      <button class="why-slider-prev" aria-label="Previous slide">&#10094;</button>
+      <div class="why-slider-dots"></div>
+      <button class="why-slider-next" aria-label="Next slide">&#10095;</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.why-slider-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.why-slider {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 2rem;
+  transition: transform 0.5s ease-in-out;
+  will-change: transform;
+}
+
+.why-slider-card {
+  flex: 0 0 calc((100% - 6rem) / 4);
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.why-slider-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.why-slider-prev,
+.why-slider-next {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #166534;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+  transition: 0.3s ease;
+}
+
+.why-slider-prev:hover,
+.why-slider-next:hover {
+  background: #166534;
+  color: #fff;
+}
+
+.why-slider-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.why-slider-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  background: #a3a3a3;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.why-slider-dots button.active {
+  width: 24px;
+  border-radius: 10px;
+  background: #166534;
+}
+
+@media (max-width: 1024px) {
+  .why-slider-card {
+    flex: 0 0 calc((100% - 2rem) / 2);
+  }
+}
+
+@media (max-width: 640px) {
+  .why-slider-card {
+    flex: 0 0 100%;
+  }
+
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .why-slider {
+    transition: none;
+  }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const slider = document.querySelector(".why-slider");
+  const wrapper = document.querySelector(".why-slider-wrapper");
+  const cards = document.querySelectorAll(".why-slider-card");
+  const prev = document.querySelector(".why-slider-prev");
+  const next = document.querySelector(".why-slider-next");
+  const dotsContainer = document.querySelector(".why-slider-dots");
+
+  if (!slider || !wrapper || !cards.length || !prev || !next || !dotsContainer) return;
+
+  let currentIndex = 0;
+  let autoSlide;
+  let maxIndex = 0;
+
+  function getVisibleSlides() {
+    if (window.innerWidth <= 640) return 1;
+    if (window.innerWidth <= 1024) return 2;
+    return 4;
+  }
+
+  function getMaxIndex() {
+    return Math.max(0, cards.length - getVisibleSlides());
+  }
+
+  function createDots() {
+    dotsContainer.innerHTML = "";
+    maxIndex = getMaxIndex();
+
+    for (let i = 0; i <= maxIndex; i++) {
+      const dot = document.createElement("button");
+      dot.setAttribute("aria-label", `Go to slide ${i + 1}`);
+
+      dot.addEventListener("click", () => {
+        currentIndex = i;
+        updateSlider();
+        restartAutoSlide();
+      });
+
+      dotsContainer.appendChild(dot);
+    }
+  }
+
+  function updateSlider() {
+    maxIndex = getMaxIndex();
+    currentIndex = Math.min(currentIndex, maxIndex);
+
+    const cardWidth = cards[0].getBoundingClientRect().width;
+    const gap = parseFloat(getComputedStyle(slider).gap) || 0;
+
+    slider.style.transform =
+      `translateX(-${currentIndex * (cardWidth + gap)}px)`;
+
+    dotsContainer.querySelectorAll("button").forEach((dot, i) => {
+      dot.classList.toggle("active", i === currentIndex);
+    });
+
+    prev.disabled = maxIndex === 0;
+    next.disabled = maxIndex === 0;
+  }
+
+  function nextSlide() {
+    currentIndex = currentIndex >= maxIndex ? 0 : currentIndex + 1;
+    updateSlider();
+  }
+
+  function prevSlide() {
+    currentIndex = currentIndex <= 0 ? maxIndex : currentIndex - 1;
+    updateSlider();
+  }
+
+  function startAutoSlide() {
+    stopAutoSlide();
+
+    if (maxIndex > 0) {
+      autoSlide = setInterval(nextSlide, 3000);
+    }
+  }
+
+  function stopAutoSlide() {
+    clearInterval(autoSlide);
+  }
+
+  function restartAutoSlide() {
+    startAutoSlide();
+  }
+
+  next.addEventListener("click", () => {
+    nextSlide();
+    restartAutoSlide();
+  });
+
+  prev.addEventListener("click", () => {
+    prevSlide();
+    restartAutoSlide();
+  });
+
+  wrapper.addEventListener("mouseenter", stopAutoSlide);
+  wrapper.addEventListener("mouseleave", startAutoSlide);
+
+  wrapper.addEventListener("touchstart", stopAutoSlide, { passive: true });
+  wrapper.addEventListener("touchend", startAutoSlide, { passive: true });
+
+  let resizeTimeout;
+
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimeout);
+
+    resizeTimeout = setTimeout(() => {
+      currentIndex = 0;
+      createDots();
+      updateSlider();
+      startAutoSlide();
+    }, 150);
+  });
+
+  createDots();
+  updateSlider();
+  startAutoSlide();
+});
+</script>
+
 
 
 
